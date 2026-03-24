@@ -1,0 +1,22 @@
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Trae
+.trae/
+
+# Node
+node_modules/
+
+# Logs
+*.log
+
+# Temp
+*.tmp
+*.temp
